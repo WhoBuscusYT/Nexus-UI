@@ -1,0 +1,11 @@
+zsharp = type.script
+
+noticed room Global[] (
+    import ZSharp.Browser():
+
+    noticed brain Start[] (
+        Browser.navbar.html.set: '''
+            <h1>Nexus UI</h1>
+        '':
+    )
+)

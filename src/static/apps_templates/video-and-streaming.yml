@@ -1,7 +1,0 @@
-- name: Zoom.exe
-  identifier:
-    id: Zoom.exe
-    kind: Exe
-    matchingStrategy: Equals
-  options:
-    - unmanage

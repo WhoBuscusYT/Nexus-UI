@@ -1,7 +1,0 @@
-- name: Picture in Picture
-  identifier:
-    id: Picture-in-Picture
-    kind: Title
-    matchingStrategy: Equals
-  options:
-    - pinned

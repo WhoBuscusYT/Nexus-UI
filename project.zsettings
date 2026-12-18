@@ -1,0 +1,10 @@
+zsharp = type.settings
+
+Project: "Nexus UI Website":
+PID: "nexus_ui_website":
+Version: [1.0.0.0]:
+Authors: ["WhoBuscusYT"]:
+Description: "The website to download Nexus UI.":
+ZSharp: [2.0.0.0]:
+
+Dependencies ():

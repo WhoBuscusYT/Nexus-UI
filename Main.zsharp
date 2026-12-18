@@ -1,0 +1,10 @@
+zsharp = type.script
+
+noticed room Main[] (
+    import ZSharp.Browser():
+
+
+    noticed brain Start[] (
+        
+    )
+)
